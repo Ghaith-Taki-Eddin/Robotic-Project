@@ -1,0 +1,15 @@
+services:
+  bridge:
+    image: ros:jazzy-ros-base
+    ports:
+      - "127.0.0.1:18441:18441"
+      - "127.0.0.1:18442:18442"
+    environment:
+      RELAY_BIND: "0.0.0.0"
+      ROS_DOMAIN_ID: "47"
+      ROS_AUTOMATIC_DISCOVERY_RANGE: LOCALHOST
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - ./ros2_ws/src/relay_bridge:/lab:ro
+    working_dir: /lab
+    command: ["bash", "-c", "source /opt/ros/jazzy/setup.bash && exec python3 -u -m relay_bridge.main"]

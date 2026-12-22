@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+/observation/
+/carrier.log
+/shuttle.log
+worlds/.*.wbproj
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/

@@ -1,0 +1,9 @@
+event,batch,topic,sender,sent_sim_s,receiver,read_sim_s
+READY,0,/relay/shuttle,shuttle,0.19,carrier,21.68
+INBOUND,1,/relay/carrier,carrier,43.52,shuttle,43.60
+OUTBOUND,1,/relay/shuttle,shuttle,51.74,carrier,51.74
+COLLECTED,1,/relay/carrier,carrier,55.57,shuttle,55.60
+INBOUND,2,/relay/carrier,carrier,99.26,shuttle,99.47
+OUTBOUND,2,/relay/shuttle,shuttle,107.62,carrier,107.71
+COLLECTED,2,/relay/carrier,carrier,111.54,shuttle,111.66
+FINISHED,2,/relay/shuttle,shuttle,111.66,carrier,131.90

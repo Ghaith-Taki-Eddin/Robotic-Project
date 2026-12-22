@@ -1,0 +1,48 @@
+[  0.00] carrier | MODE radio
+[  0.40] carrier | CAM -2.975,-1.46 (58, 84, 235) = B
+[  1.07] carrier | CAM -2.705,-1.46 (232, 59, 60) = R
+[  1.74] carrier | CAM -2.435,-1.46 (237, 214, 58) = Y
+[  2.42] carrier | CAM -2.165,-1.46 (57, 199, 74) = G
+[  3.09] carrier | CAM -1.895,-1.46 (232, 59, 60) = R
+[  3.76] carrier | CAM -1.625,-1.46 (232, 59, 60) = R
+[  4.43] carrier | CAM -1.355,-1.46 (232, 59, 60) = R
+[  5.10] carrier | CAM -1.085,-1.46 (232, 59, 60) = R
+[  5.10] carrier | PANEL BRYGRRRR
+[ 10.37] carrier | CAM -2.370,1.72 (235, 211, 57) = Y
+[ 13.76] carrier | CAM -2.370,0.98 (230, 58, 59) = R
+[ 17.15] carrier | CAM -2.370,0.24 (56, 196, 71) = G
+[ 20.54] carrier | CAM -2.370,-0.50 (58, 81, 233) = B
+[ 21.68] carrier | PLAN B->R R->R Y->R G->R
+[ 21.68] carrier | RX READY 0
+[ 25.30] carrier | LIFT pads=[0] surface=0.00
+[ 25.30] carrier | PICK B pad 0
+[ 32.46] carrier | LIFT pads=[1] surface=0.00
+[ 32.46] carrier | PICK R pad 1
+[ 41.14] carrier | RELEASE pads=[0, 1] surface=0.16
+[ 42.08] carrier | TX INBOUND 1
+[ 50.26] carrier | RX OUTBOUND 1
+[ 53.01] carrier | LIFT pads=[0, 1] surface=0.16
+[ 54.08] carrier | TX COLLECTED 1
+[ 62.06] carrier | RELEASE pads=[0] surface=0.00
+[ 62.06] carrier | DROP B -> R
+[ 66.69] carrier | RELEASE pads=[1] surface=0.00
+[ 66.69] carrier | DROP R -> R
+[ 80.24] carrier | LIFT pads=[0] surface=0.00
+[ 80.24] carrier | PICK Y pad 0
+[ 87.41] carrier | LIFT pads=[1] surface=0.00
+[ 87.41] carrier | PICK G pad 1
+[ 95.20] carrier | RELEASE pads=[0, 1] surface=0.16
+[ 96.14] carrier | TX INBOUND 2
+[104.32] carrier | RX OUTBOUND 2
+[107.07] carrier | LIFT pads=[0, 1] surface=0.16
+[108.14] carrier | TX COLLECTED 2
+[116.61] carrier | RELEASE pads=[0] surface=0.00
+[116.61] carrier | DROP Y -> R
+[122.19] carrier | RELEASE pads=[1] surface=0.00
+[122.19] carrier | DROP G -> R
+[129.23] carrier | RX FINISHED 2
+[129.23] carrier | CHECK B -> R actual=(2.0725, 0.98, 0.07) error=0.0000 m
+[129.23] carrier | CHECK R -> R actual=(2.2775, 0.98, 0.07) error=0.0000 m
+[129.23] carrier | CHECK Y -> R actual=(2.4825, 0.98, 0.07) error=0.0000 m
+[129.23] carrier | CHECK G -> R actual=(2.6875, 0.98, 0.07) error=0.0000 m
+[129.23] carrier | DONE 4/4 | two paired transfers | returned empty

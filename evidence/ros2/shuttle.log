@@ -1,0 +1,14 @@
+[  0.00] shuttle | MODE ros2
+[  0.19] shuttle | TX READY 0
+[ 43.60] shuttle | RX INBOUND 1
+[ 46.94] shuttle | LIFT pads=[0, 1] surface=0.16
+[ 50.93] shuttle | RELEASE pads=[0, 1] surface=0.16
+[ 51.74] shuttle | TX OUTBOUND 1
+[ 55.60] shuttle | RX COLLECTED 1
+[ 99.47] shuttle | RX INBOUND 2
+[102.82] shuttle | LIFT pads=[0, 1] surface=0.16
+[106.80] shuttle | RELEASE pads=[0, 1] surface=0.16
+[107.62] shuttle | TX OUTBOUND 2
+[111.66] shuttle | RX COLLECTED 2
+[111.66] shuttle | TX FINISHED 2
+[111.66] shuttle | DONE | both pairs transferred
